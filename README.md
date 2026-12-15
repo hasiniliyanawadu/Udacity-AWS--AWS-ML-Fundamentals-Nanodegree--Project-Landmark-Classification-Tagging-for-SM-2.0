@@ -54,15 +54,15 @@ Udacity-AWS-ML-Fundamentals-Project-3-Landmark-Classification-Tagging-for-Social
 - **`mean_and_std.pt`**: Saved tensor statistics for dataset normalization.
 - **`requirements.txt`**: Python package dependencies for the project.
 - **`static_images/`**: Sample training image, UI icon assets, and sample landmark prediction output (`sample_landmark_output.png`).
-- **`submission_2024-07-10T08h32m.tar.gz`**: Packaged submission archive.
+- **`submission_2024-07-10T08h32m.tar.gz`**: Packaged submission archive.[cite: 3]
 
 ## Getting Started
 
-1. **Extract and enter the project folder**
-   Unzip `4496102-landmark-classification-tagging-for-social-media-2-0.zip` and navigate into the project directory:
+1. **Clone the repository and navigate to the project subfolder**
+   Clone the repository and enter the `Udacity-AWS-ML-Fundamentals-Project-3-Landmark-Classification-Tagging-for-Social-Media-Project-main` directory:
    ```bash
-   unzip 4496102-landmark-classification-tagging-for-social-media-2-0.zip
-   cd Udacity-AWS-ML-Fundamentals-Project-3-Landmark-Classification-Tagging-for-Social-Media-Project-main
+   git clone [https://github.com/hasiniliyanawadu/Udacity-AWS--AWS-ML-Fundamentals-Nanodegree--Project-Landmark-Classification-Tagging-for-SM-2.0.git](https://github.com/hasiniliyanawadu/Udacity-AWS--AWS-ML-Fundamentals-Nanodegree--Project-Landmark-Classification-Tagging-for-SM-2.0.git)
+   cd "Udacity-AWS--AWS-ML-Fundamentals-Nanodegree--Project-Landmark-Classification-Tagging-for-SM-2.0/Udacity-AWS-ML-Fundamentals-Project-3-Landmark-Classification-Tagging-for-Social-Media-Project-main"
    ```
 
 2. **Install dependencies and open the notebooks**
@@ -81,16 +81,10 @@ git init
 git add .
 git commit -m "Add Landmark Classification and Tagging for Social Media 2.0 project"
 git branch -M main
-git remote add origin [https://github.com/hasiniliyanawadu/Udacity-AWS--AWS-ML-Fundamentals-Nanodegree--Project-Landmark-Classification--Tagging-for-SM-2.0.git](https://github.com/hasiniliyanawadu/Udacity-AWS--AWS-ML-Fundamentals-Nanodegree--Project-Landmark-Classification--Tagging-for-SM-2.0.git)
+git remote add origin [https://github.com/hasiniliyanawadu/Udacity-AWS--AWS-ML-Fundamentals-Nanodegree--Project-Landmark-Classification-Tagging-for-SM-2.0.git](https://github.com/hasiniliyanawadu/Udacity-AWS--AWS-ML-Fundamentals-Nanodegree--Project-Landmark-Classification-Tagging-for-SM-2.0.git)
 git push -u origin main
 ```
 
 ## Acknowledgments
 
 - **AWS AI & ML Scholarship Program** and **Udacity** (*AWS Machine Learning Fundamentals Nanodegree*) for the project starter code, notebooks, and guidelines.
-````[cite: 3]
-
----
-
-### Quick Upload Note
-Your entire archive is only ~3.2 MB compressed (~4.5 MB uncompressed), so all files are well within GitHub's size limits[cite: 3]. Pushing via Git from your terminal is usually the smoothest way to preserve the `src/` and `static_images/` folder structure without manual subfolder steps[cite: 3].
